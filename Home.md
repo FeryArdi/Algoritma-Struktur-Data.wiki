@@ -2,6 +2,7 @@
 # Algoritma Struktur Data
 
 Chapter 1:
+
 Introduction To Algorithms
 Algoritma merupakan sekumpulan perintah untuk menyelesaikan suatu masalah.
 
@@ -20,7 +21,7 @@ Disini Algoritma Binary Search memulai dengan mencari angkah tengah yaitu 50, ji
 Contoh Code implementasi Binary Search pada python:
 [Link Code](https://colab.research.google.com/drive/1glJVwYBLPFa8brAL4JnYV4mrlblV79zf?usp=drive_link)
 
-running time
+Running Time
 
 kita selalu diharuskan untuk memilih algoritma yang paling efisian dari segi waktu dan ukuran. Bagaimana kita dapat mengefisienkan algoritma Binary Search.
 Pendekatan yang per
