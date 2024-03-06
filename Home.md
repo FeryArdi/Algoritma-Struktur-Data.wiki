@@ -16,7 +16,9 @@ Simple Search bekerja dengan melakukan pencarian hingga menemukan angka yang dic
 
 2. Binary Search
 Disini Algoritma Binary Search memulai dengan mencari angkah tengah yaitu 50, jika salah maka akan diberitahu terlalu besar atau terlalu kecil. Misalnya terlalu kecil maka Algoritma Binary Search akan mengeliminasi angka dari 1-50, maka tersisa angka 50-100 dan akan dipilih angka 75 untuk nilai tengah dan akan terus diambil nilai tengah dari list tersebut hinggah menemukan angka yang dicari. dengan menggunakan Binary Search akan mengeliminasi angka sebanyak setengah dari angka yang ditebak. Jika jumlah angka 100, maka paling banyak menebak sebanyak 7 kali. Jadi secara umum jika kita menggunakan binary search untuk elemen sejumlah "N" maka akan dibutuhkan step sebanyak log2 N untuk step paling buruknya. Binary search hanya dapat digunakan jika list element sudah berurutan.
+
 Contoh Code:
+
 [Link Code](https://colab.research.google.com/drive/1glJVwYBLPFa8brAL4JnYV4mrlblV79zf?usp=drive_link)
 
 running time
