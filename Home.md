@@ -40,7 +40,7 @@ menggabarkan box dengan cara melipat kertas. dengan 1 kali melipat kertas sama d
 
 Big o notation berbicara bagaimana kondisi terburuk meskipun jika menggunaakan simple search dapat menemukan elemen dengan cepat jika elemen tersebut berada pada list pertama. Berikut daftar Big O Notation dari yang tercepat sampai yang paling lambat.
 1. O(log n) contoh Binary Search
-2. O(n) Contoh Simple Search
+2. O(n) contoh Simple Search
 3. O(n*log n) contoh quicksort
 4. O(n^2) contoh selection sort
 5. O(n!) contoh the traveling seles person
